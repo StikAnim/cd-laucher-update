@@ -1,57 +1,52 @@
 {
-  "version": "1.7.5.1",
+  "version": "1.7.5.2",
   "force": false,
-  "released": "2026-12-01",
+  "released": "2026-12-19",
   "notes": "",
   "package": {
-    "name": "CDLauncher_update_1.7.5.1.zip",
-    "size": 221532814,
-    "sha256": "0d9c9e6b5e63c8928605c5f3899fee465f7ec465f6383c9e2058065472fcdeda",
+    "name": "CDLauncher_update_1.7.5.2.zip",
+    "size": 187451256,
+    "sha256": "dc28654d73f6b7a46c2d76927f4598d21fc231d60a149c42fe965c29e91d53cd",
     "parts": [
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.001",
+        "file": "CDLauncher_update_1.7.5.2.zip.001",
         "size": 25165824,
-        "sha256": "e2ccf45fd46332e31f61bda03cd9cff4b52c0686f34752cf74223d565c898779"
+        "sha256": "c06e11b274bfe63e702b94ed9c80d116a41b700b29f4812d4aedae6263aba8fb"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.002",
+        "file": "CDLauncher_update_1.7.5.2.zip.002",
         "size": 25165824,
-        "sha256": "8b55351f4eaf184b09e69a37b6eefd760a0a71edc6045e415d35e467e1ca9748"
+        "sha256": "5d9d71920699b9287c5ddd9cc04c025d7f8ac798f5cc369d26ce319206a679a9"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.003",
+        "file": "CDLauncher_update_1.7.5.2.zip.003",
         "size": 25165824,
-        "sha256": "07252637c3efc13baab358b691a8e1f747543cc2b642d8ee8918e2b628b58eb0"
+        "sha256": "28c9ea1f8be76a286ed0e7b1d79bafa7566d34acc94d90b4bbca393c00fad612"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.004",
+        "file": "CDLauncher_update_1.7.5.2.zip.004",
         "size": 25165824,
-        "sha256": "280b0a88ea4b55f0b66e660c25ae5c57106ef14b6ddbbd177fbf2abd47de4bad"
+        "sha256": "120af969012ad86dd1b8cecf2d510b5372f61339b7b4c1c87b5a9dbe4436c0c7"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.005",
+        "file": "CDLauncher_update_1.7.5.2.zip.005",
         "size": 25165824,
-        "sha256": "3e6f22a08611a8fde21c72e5cbfb9667869881ad87b811a3b369a1eae780758e"
+        "sha256": "2a6aee24323b7c2eaebd4a11ba2370c022546cbedf9ccd18f016f0ba590ba11e"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.006",
+        "file": "CDLauncher_update_1.7.5.2.zip.006",
         "size": 25165824,
-        "sha256": "d1b0027c9086207e39d33c11130296bfb8d12e2747e1f2be853115c92a6fc6e5"
+        "sha256": "452fb1eb3944f8b345ecd09899421462184b721d107a3174a173a525408ae3b3"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.007",
+        "file": "CDLauncher_update_1.7.5.2.zip.007",
         "size": 25165824,
-        "sha256": "2fd4f25d8ce9926c6f6e387b0b4e5ffbd5c92389ac1f2e4c3387d4c137a71df3"
+        "sha256": "0aa7fab8f1abf726dd133683405c8805e9d995bd00288ef28678b714ea7a021f"
       },
       {
-        "file": "CDLauncher_update_1.7.5.1.zip.008",
-        "size": 25165824,
-        "sha256": "391ad72c1036caf801468a6b109098c03d90d7f27f9615d66fd074a9516c9eee"
-      },
-      {
-        "file": "CDLauncher_update_1.7.5.1.zip.009",
-        "size": 20206222,
-        "sha256": "64db36e57d438d6d2675e04eb6a1118627393a286e1040969fcd2ff451032663"
+        "file": "CDLauncher_update_1.7.5.2.zip.008",
+        "size": 11290488,
+        "sha256": "b66189facce0429247d0dc848a22055f171018a7ffe4acf49a1416b54075303b"
       }
     ]
   }
